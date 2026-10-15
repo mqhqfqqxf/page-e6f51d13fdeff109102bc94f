@@ -1,0 +1,204 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>clash官网：客户端下载、机场订阅与网络加速指南</title><meta name="description" content="clash官网介绍机场订阅与 Clash 客户端的关系，说明基础版、旗舰版和团队版套餐，并给出导入订阅、选择节点与系统代理的配置顺序及常见问题。"><meta name="keywords" content="clash官网,clash官网机场,clash vpn,机场订阅,客户端下载,网络加速,加速器,官网下载"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-33f0e69b81.donglanrc.cn/"><meta property="og:type" content="website"><meta property="og:title" content="clash官网：客户端下载、机场订阅与网络加速指南"><meta property="og:description" content="clash官网介绍机场订阅与 Clash 客户端的关系，说明基础版、旗舰版和团队版套餐，并给出导入订阅、选择节点与系统代理的配置顺序及常见问题。"><meta property="og:url" content="https://p-33f0e69b81.donglanrc.cn/"><meta property="og:site_name" content="clash官网"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-33f0e69b81.donglanrc.cn/", "name": "clash官网：客户端下载、机场订阅与网络加速指南", "description": "clash官网介绍机场订阅与 Clash 客户端的关系，说明基础版、旗舰版和团队版套餐，并给出导入订阅、选择节点与系统代理的配置顺序及常见问题。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="e6f51d13fdeff109102bc94f:cb6c20a6e01b2de48121503600ae128a2accb09d17478921be9b44b5503f4403:a08f18d2e9039d188a0b"></head><body id="top">
+
+
+
+
+
+
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:#061428;color:#e8f4f8;font-family:system-ui,"PingFang SC","Noto Sans SC",sans-serif;font-size:17px;line-height:1.75}
+a{color:#8ef6ea;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 48px}
+header{padding:8px 0 18px;border-bottom:1px solid #1a4a66}
+.brand{margin:0;font-size:1.85rem;line-height:1.3;color:#f4fdff}
+nav{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:12px}
+nav a{background:#0c3148;color:#dffaf6;padding:6px 10px;border-radius:8px;font-size:0.95rem}
+.hero{margin-top:22px;padding:18px;background:#0c2340;border:1px solid #1d6d86;border-radius:14px}
+.hero p{margin:0 0 10px}
+.tag{display:inline-block;margin:0 8px 8px 0;padding:2px 8px;border-radius:999px;background:#134e5a;color:#d9fffa;font-size:0.85rem}
+h2{margin:32px 0 12px;font-size:1.35rem;color:#f7feff}
+h3{margin:16px 0 8px;font-size:1.08rem;color:#d8fbff}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.2em}
+li{margin:0 0 6px}
+.card{background:#0c2340;border:1px solid #1b4e68;border-radius:12px;padding:14px 14px 6px;margin:0 0 12px}
+.plan{background:#0c2340;border:1px solid #1b4e68;border-radius:12px;padding:14px;margin:0 0 12px}
+.plan.featured{border-color:#2ee6d6;box-shadow:inset 0 0 0 1px #2ee6d6}
+.price{font-size:1.35rem;color:#b8fff6;margin:4px 0}
+.year{color:#c5e4ee;margin-top:0}
+.badge{display:inline-block;background:#146b74;color:#e9fffc;font-size:0.8rem;padding:2px 8px;border-radius:999px}
+.steps{list-style:none;padding:0;margin:0}
+.steps li{background:#0c2340;border-left:4px solid #2ee6d6;border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.step-no{display:block;color:#8ef6ea;font-weight:700;margin-bottom:4px}
+details{background:#0c2340;border:1px solid #1b4e68;border-radius:10px;padding:10px 12px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:700;color:#f3feff}
+details p{margin:8px 0 4px}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid #1a4a66;color:#c5dde6;font-size:0.95rem}
+</style>
+
+
+<div class="wrap">
+<header>
+<p class="brand">clash官网</p>
+<nav>
+<a href="#about">品牌简介</a>
+<a href="#scenes">使用场景</a>
+<a href="#plans">套餐</a>
+<a href="#flow">配置流程</a>
+<a href="#download">客户端下载</a>
+<a href="#faq">常见问题</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<h1>clash官网</h1>
+<p>本页说明 clash官网机场订阅与 Clash 客户端如何配合完成网络加速：客户端负责规则匹配和流量转发，订阅提供节点、流量与有效期。页面按纵向顺序写出选套餐、获取客户端、导入订阅和检查连通性的步骤。</p>
+<span class="tag">机场订阅</span>
+<span class="tag">客户端下载</span>
+<span class="tag">规则代理</span>
+</section>
+<section id="about">
+<h2>品牌简介</h2>
+<p>clash官网把「客户端」和「机场」分成两件事来写。Clash 是规则型代理客户端，常见能力包括按域名或进程分流、系统代理以及可选的虚拟网卡模式。机场订阅则是一组定期更新的节点信息，通常以订阅链接的形式交给客户端。</p>
+<p>因此，只安装客户端还不能获得可用线路；只购买流量而没有正确导入，也无法在系统里生效。clash官网 VPN 相关说明都围绕这一配合关系：先确认设备与套餐，再导入订阅，最后按场景选择规则或全局。</p>
+<div class="card">
+<h3>页面能帮你确认的事</h3>
+<ul>
+<li>三档套餐的月付、年付、流量和同时在线设备数</li>
+<li>流媒体、日常浏览和游戏对线路类型的不同要求</li>
+<li>从下载客户端到出现可用节点的配置顺序</li>
+<li>订阅失效、模式选错、设备数超限时先查什么</li>
+</ul>
+</div>
+</section>
+<section id="scenes">
+<h2>使用场景</h2>
+<div class="card">
+<h3>日常浏览与远程办公</h3>
+<p>邮件、文档和普通网页更适合规则模式：需要走代理的域名走节点，其余直连。基础版的普通线路节点池面向这类流量，三台设备适合手机、电脑和平板轮流使用。</p>
+</div>
+<div class="card">
+<h3>流媒体</h3>
+<p>部分平台会校验线路所在地区和地址纯净度。旗舰版列出全节点原生流媒体解锁，适合需要稳定观看的家庭账号。若只是偶尔打开视频页，基础版的基础流媒体解锁即可先试用。</p>
+</div>
+<div class="card">
+<h3>在线游戏</h3>
+<p>游戏更在意抖动和丢包，而不只是峰值带宽。旗舰版包含 IPLC 专线方向的游戏加速优化，适合把游戏进程或对应域名单独交给低抖动节点，同时让本地下载保持直连。</p>
+</div>
+<div class="card">
+<h3>小团队共用</h3>
+<p>团队版提高流量到每月 1000GB，并支持 20 台设备同时在线，还写明企业定制路由和专属客户经理。适合工作室统一分发订阅，而不是每人各买一个容易混淆的短订阅。</p>
+</div>
+</section>
+<section id="plans">
+<h2>套餐方案</h2>
+<p>价格与包含项如下。年付按页面标价一次支付，不另作折扣换算。节点质量会随线路负载变化，购买后以控制台里的实时节点和剩余流量为准。</p>
+<article class="plan">
+<h3>基础版</h3>
+<p class="price">¥15/月</p>
+<p class="year">按年付仅需 ¥150/年</p>
+<ul>
+<li>每月 100GB 极速流量</li>
+<li>支持 3 台设备同时在线</li>
+<li>解锁基础流媒体</li>
+<li>普通线路节点池</li>
+</ul>
+<p><a href="#flow">按此套餐查看配置流程</a></p>
+</article>
+<article class="plan featured">
+<h3>旗舰版 <span class="badge">常用</span></h3>
+<p class="price">¥35/月</p>
+<p class="year">按年付仅需 ¥350/年</p>
+<ul>
+<li>每月 300GB 极速流量</li>
+<li>支持 5 台设备同时在线</li>
+<li>全节点原生流媒体解锁</li>
+<li>IPLC 专线游戏加速优化</li>
+<li>7x24 优先工单支持</li>
+</ul>
+<p><a href="#flow">按此套餐查看配置流程</a></p>
+</article>
+<article class="plan">
+<h3>团队版</h3>
+<p class="price">¥85/月</p>
+<p class="year">按年付仅需 ¥850/年</p>
+<ul>
+<li>每月 1000GB 极速流量</li>
+<li>支持 20 台设备同时在线</li>
+<li>VIP 专属高带宽节点</li>
+<li>支持企业定制路由</li>
+<li>专属客户经理服务</li>
+</ul>
+<p><a href="#flow">按此套餐查看配置流程</a></p>
+</article>
+</section>
+<section id="flow">
+<h2>操作说明：配置流程</h2>
+<p>下面按实际操作顺序排列。每完成一步再进入下一步，避免订阅还没导入就反复切换模式。</p>
+<ol class="steps">
+<li><span class="step-no">步骤 1　确认系统与设备数</span>先看手机、电脑是否在套餐允许的同时在线数量内。超出后，新设备可能把较早的会话挤下线。团队使用时指定一人保管订阅链接，不要发到公开群。</li>
+<li><span class="step-no">步骤 2　获取对应系统的客户端</span>到本页<a href="#download">客户端下载</a>查看 Windows、macOS、Android 与 iOS 的常见客户端类型。安装包只从你信任的发布页获取，安装后先打开一次，让系统完成网络权限提示。</li>
+<li><span class="step-no">步骤 3　复制机场订阅</span>在购买后的用户面板复制订阅链接。链接一般包含访问凭据，不要截图发到论坛。若面板同时给出 Clash 专用订阅和通用订阅，优先选标明 Clash 的那一条。</li>
+<li><span class="step-no">步骤 4　在客户端导入</span>使用客户端里的「从 URL 导入」或「配置 / 订阅」入口粘贴链接并更新。成功后应出现节点列表和策略组。若列表为空，先看订阅是否过期，再看链接是否被聊天软件截断。</li>
+<li><span class="step-no">步骤 5　选择模式与节点</span>日常选规则模式，需要整机都走代理时再改全局，排查本机网络时用直连。流媒体选套餐中标注解锁的节点；游戏优先低延迟的专线或 VIP 节点，而不是只看测速里的最高下载数字。</li>
+<li><span class="step-no">步骤 6　打开系统代理或虚拟网卡</span>浏览器能走代理但其他软件不能时，再启用系统代理或 TUN / 虚拟网卡，并允许操作系统的网络扩展。改完后用面板里的连通性测试看延迟，不要同时开两个代理客户端抢同一端口。</li>
+<li><span class="step-no">步骤 7　核对流量与更新</span>客户端显示的已用流量可能和面板有延迟。接近月流量上限前，在面板看重置日。节点维护后点一次更新订阅，而不是反复重装客户端。</li>
+</ol>
+</section>
+<section id="download">
+<h2>客户端下载</h2>
+<p>clash官网不把安装包嵌在本页，避免来源不清的文件。请在各系统的可信发布渠道获取客户端，再回到上面的配置流程导入订阅。官网下载指引只区分系统，不代替你核对版本说明。</p>
+<div class="card">
+<h3>桌面</h3>
+<ul>
+<li>Windows：选择支持 Clash 订阅与系统代理的图形客户端，安装后允许其通过防火墙。</li>
+<li>macOS：若启用虚拟网卡，需要在系统设置中允许网络扩展，并按提示输入登录密码。</li>
+</ul>
+</div>
+<div class="card">
+<h3>移动设备</h3>
+<ul>
+<li>Android：安装后授予 VPN 连接权限，导入订阅再选择节点。</li>
+<li>iOS：使用支持 Clash 配置的客户端，按系统提示安装描述或开启 VPN 配置，权限以系统弹窗为准。</li>
+</ul>
+</div>
+<p><a href="#flow">返回配置流程</a> · <a href="#plans">返回套餐</a></p>
+</section>
+<section id="faq">
+<h2>常见问题</h2>
+<details>
+<summary>clash官网和 Clash 客户端是什么关系？</summary>
+<p>客户端是安装在设备上的代理程序，负责读取规则并把流量送到你选中的节点。clash官网这页说明的是配套的机场订阅、套餐和配置顺序。没有有效订阅时，客户端只能保持直连或空节点列表。</p>
+</details>
+<details>
+<summary>订阅链接应该发给别人吗？</summary>
+<p>不要。订阅链接相当于节点服务的访问凭证，转发后会计入你的设备数和流量。团队版如需分发，由管理员在面板里分账号或重置链接，而不是把同一条长链接贴到公开场合。</p>
+</details>
+<details>
+<summary>规则模式和全局模式怎么选？</summary>
+<p>规则模式按域名、IP 或进程决定代理还是直连，适合办公和日常浏览，也能减少不必要的流量消耗。全局模式让符合客户端接管范围的流量都走当前节点，适合临时验证某条线路。排查本地网络故障时用直连，确认问题是否出在代理上。</p>
+</details>
+<details>
+<summary>为什么更新订阅后还是打不开？</summary>
+<p>先看订阅到期日和剩余流量，再确认当前模式不是直连、节点不是故障分组。随后检查是否有第二个代理软件占用同一端口，以及系统是否拦截了客户端的网络扩展。流媒体失败时换同地区的其他解锁节点，而不是连续点击测速。</p>
+</details>
+<details>
+<summary>流量每个月如何计算？</summary>
+<p>基础版 100GB、旗舰版 300GB、团队版 1000GB，均按套餐所写的月周期计算。上传和下载通常都计入。重置时间以购买后面板显示为准。客户端数字若与面板不一致，以面板结算为准，并手动更新一次订阅。</p>
+</details>
+<details>
+<summary>加速器和机场订阅有什么差别？</summary>
+<p>很多游戏加速器只优化指定游戏的路由。机场订阅配合 Clash 客户端后，可以由规则决定哪些网站、应用走节点。旗舰版里的 IPLC 优化针对游戏延迟，不等于所有软件都会自动加速。选套餐时按流量、设备数和是否需要流媒体解锁来判断，而不是只看「加速器」三个字。</p>
+</details>
+</section>
+<section><h2>套餐</h2><div class="cards"><div class="card plan-card"><h3>基础版</h3><div class="plan-price">¥15/月</div><p class="plan-annual">按年付仅需 ¥150/年</p><ul class="plan-list"><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul><a href="#" class="button primary">立即购买 ↗</a></div><div class="card plan-card featured"><span class="plan-badge">最受欢迎</span><h3>旗舰版</h3><div class="plan-price">¥35/月</div><p class="plan-annual">按年付仅需 ¥350/年</p><ul class="plan-list"><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul><a href="#" class="button primary">立即购买 ↗</a></div><div class="card plan-card"><h3>团队版</h3><div class="plan-price">¥85/月</div><p class="plan-annual">按年付仅需 ¥850/年</p><ul class="plan-list"><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul><a href="#" class="button primary">立即购买 ↗</a></div></div></section><section><h2>客户端</h2><div class="client"><span class="platform" aria-hidden="true">W</span><h3>Windows</h3><p>桌面电脑</p><a href="#">下载 Windows ↗</a></div><div class="client"><span class="platform" aria-hidden="true">M</span><h3>macOS</h3><p>Mac 电脑</p><a href="#">下载 macOS ↗</a></div><div class="client"><span class="platform" aria-hidden="true">i</span><h3>iOS</h3><p>iPhone / iPad</p><a href="#">下载 iOS ↗</a></div><div class="client"><span class="platform" aria-hidden="true">A</span><h3>Android</h3><p>安卓手机与平板</p><a href="#">下载 Android ↗</a></div><div class="client"><span class="platform" aria-hidden="true">L</span><h3>Linux</h3><p>Linux 桌面</p><a href="#">下载 Linux ↗</a></div></section></main>
+<footer>
+<p>clash官网用于说明机场订阅、客户端下载入口和配置顺序。套餐功能以本页列表为准；节点名称、剩余流量和工单入口以购买后的用户面板为准。请只从可信来源安装客户端，并妥善保管订阅链接。</p>
+</footer>
+</div>
+
+<script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>

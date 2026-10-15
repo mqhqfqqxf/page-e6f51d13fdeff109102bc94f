@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "a5dbf5b9b03afed01259db78",
+  "owner": "mqhqfqqxf",
+  "repo": "page-e6f51d13fdeff109102bc94f",
+  "title": "clash官网",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e6f51d13fdeff109102bc94f",
+      "a": "clash官网",
+      "b": "",
+      "entity": "clash官网",
+      "brand": "clash官网",
+      "separator": "",
+      "path": "index.html",
+      "hash": "cb6c20a6e01b2de48121503600ae128a2accb09d17478921be9b44b5503f4403",
+      "content": {
+        "keyword1": "clash官网",
+        "keyword2": "",
+        "primary_entity": "clash官网",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "clash官网介绍机场订阅与 Clash 客户端的关系，说明基础版、旗舰版和团队版套餐，并给出导入订阅、选择节点与系统代理的配置顺序及常见问题。",
+          "AI_DESCRIPTION": "clash官网介绍机场订阅与 Clash 客户端的关系，说明基础版、旗舰版和团队版套餐，并给出导入订阅、选择节点与系统代理的配置顺序及常见问题。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n<style>\n*{box-sizing:border-box}\nhtml{scroll-behavior:auto}\nbody{margin:0;background:#061428;color:#e8f4f8;font-family:system-ui,\"PingFang SC\",\"Noto Sans SC\",sans-serif;font-size:17px;line-height:1.75}\na{color:#8ef6ea;text-decoration:none}\na:hover{text-decoration:underline}\n.wrap{max-width:880px;margin:0 auto;padding:20px 16px 48px}\nheader{padding:8px 0 18px;border-bottom:1px solid #1a4a66}\n.brand{margin:0;font-size:1.85rem;line-height:1.3;color:#f4fdff}\nnav{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:12px}\nnav a{background:#0c3148;color:#dffaf6;padding:6px 10px;border-radius:8px;font-size:0.95rem}\n.hero{margin-top:22px;padding:18px;background:#0c2340;border:1px solid #1d6d86;border-radius:14px}\n.hero p{margin:0 0 10px}\n.tag{display:inline-block;margin:0 8px 8px 0;padding:2px 8px;border-radius:999px;background:#134e5a;color:#d9fffa;font-size:0.85rem}\nh2{margin:32px 0 12px;font-size:1.35rem;color:#f7feff}\nh3{margin:16px 0 8px;font-size:1.08rem;color:#d8fbff}\np{margin:0 0 12px}\nul,ol{margin:0 0 12px;padding-left:1.2em}\nli{margin:0 0 6px}\n.card{background:#0c2340;border:1px solid #1b4e68;border-radius:12px;padding:14px 14px 6px;margin:0 0 12px}\n.plan{background:#0c2340;border:1px solid #1b4e68;border-radius:12px;padding:14px;margin:0 0 12px}\n.plan.featured{border-color:#2ee6d6;box-shadow:inset 0 0 0 1px #2ee6d6}\n.price{font-size:1.35rem;color:#b8fff6;margin:4px 0}\n.year{color:#c5e4ee;margin-top:0}\n.badge{display:inline-block;background:#146b74;color:#e9fffc;font-size:0.8rem;padding:2px 8px;border-radius:999px}\n.steps{list-style:none;padding:0;margin:0}\n.steps li{background:#0c2340;border-left:4px solid #2ee6d6;border-radius:10px;padding:12px 14px;margin:0 0 12px}\n.step-no{display:block;color:#8ef6ea;font-weight:700;margin-bottom:4px}\ndetails{background:#0c2340;border:1px solid #1b4e68;border-radius:10px;padding:10px 12px;margin:0 0 10px}\nsummary{cursor:pointer;font-weight:700;color:#f3feff}\ndetails p{margin:8px 0 4px}\nfooter{margin-top:28px;padding-top:14px;border-top:1px solid #1a4a66;color:#c5dde6;font-size:0.95rem}\n</style>\n\n\n<div class=\"wrap\">\n<header>\n<p class=\"brand\">clash官网</p>\n<nav>\n<a href=\"#about\">品牌简介</a>\n<a href=\"#scenes\">使用场景</a>\n<a href=\"#plans\">套餐</a>\n<a href=\"#flow\">配置流程</a>\n<a href=\"#download\">客户端下载</a>\n<a href=\"#faq\">常见问题</a>\n</nav>\n</header>\n<main>\n<section class=\"hero\">\n<h1>clash官网</h1>\n<p>本页说明 clash官网机场订阅与 Clash 客户端如何配合完成网络加速：客户端负责规则匹配和流量转发，订阅提供节点、流量与有效期。页面按纵向顺序写出选套餐、获取客户端、导入订阅和检查连通性的步骤。</p>\n<span class=\"tag\">机场订阅</span>\n<span class=\"tag\">客户端下载</span>\n<span class=\"tag\">规则代理</span>\n</section>\n<section id=\"about\">\n<h2>品牌简介</h2>\n<p>clash官网把「客户端」和「机场」分成两件事来写。Clash 是规则型代理客户端，常见能力包括按域名或进程分流、系统代理以及可选的虚拟网卡模式。机场订阅则是一组定期更新的节点信息，通常以订阅链接的形式交给客户端。</p>\n<p>因此，只安装客户端还不能获得可用线路；只购买流量而没有正确导入，也无法在系统里生效。clash官网 VPN 相关说明都围绕这一配合关系：先确认设备与套餐，再导入订阅，最后按场景选择规则或全局。</p>\n<div class=\"card\">\n<h3>页面能帮你确认的事</h3>\n<ul>\n<li>三档套餐的月付、年付、流量和同时在线设备数</li>\n<li>流媒体、日常浏览和游戏对线路类型的不同要求</li>\n<li>从下载客户端到出现可用节点的配置顺序</li>\n<li>订阅失效、模式选错、设备数超限时先查什么</li>\n</ul>\n</div>\n</section>\n<section id=\"scenes\">\n<h2>使用场景</h2>\n<div class=\"card\">\n<h3>日常浏览与远程办公</h3>\n<p>邮件、文档和普通网页更适合规则模式：需要走代理的域名走节点，其余直连。基础版的普通线路节点池面向这类流量，三台设备适合手机、电脑和平板轮流使用。</p>\n</div>\n<div class=\"card\">\n<h3>流媒体</h3>\n<p>部分平台会校验线路所在地区和地址纯净度。旗舰版列出全节点原生流媒体解锁，适合需要稳定观看的家庭账号。若只是偶尔打开视频页，基础版的基础流媒体解锁即可先试用。</p>\n</div>\n<div class=\"card\">\n<h3>在线游戏</h3>\n<p>游戏更在意抖动和丢包，而不只是峰值带宽。旗舰版包含 IPLC 专线方向的游戏加速优化，适合把游戏进程或对应域名单独交给低抖动节点，同时让本地下载保持直连。</p>\n</div>\n<div class=\"card\">\n<h3>小团队共用</h3>\n<p>团队版提高流量到每月 1000GB，并支持 20 台设备同时在线，还写明企业定制路由和专属客户经理。适合工作室统一分发订阅，而不是每人各买一个容易混淆的短订阅。</p>\n</div>\n</section>\n<section id=\"plans\">\n<h2>套餐方案</h2>\n<p>价格与包含项如下。年付按页面标价一次支付，不另作折扣换算。节点质量会随线路负载变化，购买后以控制台里的实时节点和剩余流量为准。</p>\n<article class=\"plan\">\n<h3>基础版</h3>\n<p class=\"price\">¥15/月</p>\n<p class=\"year\">按年付仅需 ¥150/年</p>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n<p><a href=\"#flow\">按此套餐查看配置流程</a></p>\n</article>\n<article class=\"plan featured\">\n<h3>旗舰版 <span class=\"badge\">常用</span></h3>\n<p class=\"price\">¥35/月</p>\n<p class=\"year\">按年付仅需 ¥350/年</p>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7x24 优先工单支持</li>\n</ul>\n<p><a href=\"#flow\">按此套餐查看配置流程</a></p>\n</article>\n<article class=\"plan\">\n<h3>团队版</h3>\n<p class=\"price\">¥85/月</p>\n<p class=\"year\">按年付仅需 ¥850/年</p>\n<ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n<p><a href=\"#flow\">按此套餐查看配置流程</a></p>\n</article>\n</section>\n<section id=\"flow\">\n<h2>操作说明：配置流程</h2>\n<p>下面按实际操作顺序排列。每完成一步再进入下一步，避免订阅还没导入就反复切换模式。</p>\n<ol class=\"steps\">\n<li><span class=\"step-no\">步骤 1　确认系统与设备数</span>先看手机、电脑是否在套餐允许的同时在线数量内。超出后，新设备可能把较早的会话挤下线。团队使用时指定一人保管订阅链接，不要发到公开群。</li>\n<li><span class=\"step-no\">步骤 2　获取对应系统的客户端</span>到本页<a href=\"#download\">客户端下载</a>查看 Windows、macOS、Android 与 iOS 的常见客户端类型。安装包只从你信任的发布页获取，安装后先打开一次，让系统完成网络权限提示。</li>\n<li><span class=\"step-no\">步骤 3　复制机场订阅</span>在购买后的用户面板复制订阅链接。链接一般包含访问凭据，不要截图发到论坛。若面板同时给出 Clash 专用订阅和通用订阅，优先选标明 Clash 的那一条。</li>\n<li><span class=\"step-no\">步骤 4　在客户端导入</span>使用客户端里的「从 URL 导入」或「配置 / 订阅」入口粘贴链接并更新。成功后应出现节点列表和策略组。若列表为空，先看订阅是否过期，再看链接是否被聊天软件截断。</li>\n<li><span class=\"step-no\">步骤 5　选择模式与节点</span>日常选规则模式，需要整机都走代理时再改全局，排查本机网络时用直连。流媒体选套餐中标注解锁的节点；游戏优先低延迟的专线或 VIP 节点，而不是只看测速里的最高下载数字。</li>\n<li><span class=\"step-no\">步骤 6　打开系统代理或虚拟网卡</span>浏览器能走代理但其他软件不能时，再启用系统代理或 TUN / 虚拟网卡，并允许操作系统的网络扩展。改完后用面板里的连通性测试看延迟，不要同时开两个代理客户端抢同一端口。</li>\n<li><span class=\"step-no\">步骤 7　核对流量与更新</span>客户端显示的已用流量可能和面板有延迟。接近月流量上限前，在面板看重置日。节点维护后点一次更新订阅，而不是反复重装客户端。</li>\n</ol>\n</section>\n<section id=\"download\">\n<h2>客户端下载</h2>\n<p>clash官网不把安装包嵌在本页，避免来源不清的文件。请在各系统的可信发布渠道获取客户端，再回到上面的配置流程导入订阅。官网下载指引只区分系统，不代替你核对版本说明。</p>\n<div class=\"card\">\n<h3>桌面</h3>\n<ul>\n<li>Windows：选择支持 Clash 订阅与系统代理的图形客户端，安装后允许其通过防火墙。</li>\n<li>macOS：若启用虚拟网卡，需要在系统设置中允许网络扩展，并按提示输入登录密码。</li>\n</ul>\n</div>\n<div class=\"card\">\n<h3>移动设备</h3>\n<ul>\n<li>Android：安装后授予 VPN 连接权限，导入订阅再选择节点。</li>\n<li>iOS：使用支持 Clash 配置的客户端，按系统提示安装描述或开启 VPN 配置，权限以系统弹窗为准。</li>\n</ul>\n</div>\n<p><a href=\"#flow\">返回配置流程</a> · <a href=\"#plans\">返回套餐</a></p>\n</section>\n<section id=\"faq\">\n<h2>常见问题</h2>\n<details>\n<summary>clash官网和 Clash 客户端是什么关系？</summary>\n<p>客户端是安装在设备上的代理程序，负责读取规则并把流量送到你选中的节点。clash官网这页说明的是配套的机场订阅、套餐和配置顺序。没有有效订阅时，客户端只能保持直连或空节点列表。</p>\n</details>\n<details>\n<summary>订阅链接应该发给别人吗？</summary>\n<p>不要。订阅链接相当于节点服务的访问凭证，转发后会计入你的设备数和流量。团队版如需分发，由管理员在面板里分账号或重置链接，而不是把同一条长链接贴到公开场合。</p>\n</details>\n<details>\n<summary>规则模式和全局模式怎么选？</summary>\n<p>规则模式按域名、IP 或进程决定代理还是直连，适合办公和日常浏览，也能减少不必要的流量消耗。全局模式让符合客户端接管范围的流量都走当前节点，适合临时验证某条线路。排查本地网络故障时用直连，确认问题是否出在代理上。</p>\n</details>\n<details>\n<summary>为什么更新订阅后还是打不开？</summary>\n<p>先看订阅到期日和剩余流量，再确认当前模式不是直连、节点不是故障分组。随后检查是否有第二个代理软件占用同一端口，以及系统是否拦截了客户端的网络扩展。流媒体失败时换同地区的其他解锁节点，而不是连续点击测速。</p>\n</details>\n<details>\n<summary>流量每个月如何计算？</summary>\n<p>基础版 100GB、旗舰版 300GB、团队版 1000GB，均按套餐所写的月周期计算。上传和下载通常都计入。重置时间以购买后面板显示为准。客户端数字若与面板不一致，以面板结算为准，并手动更新一次订阅。</p>\n</details>\n<details>\n<summary>加速器和机场订阅有什么差别？</summary>\n<p>很多游戏加速器只优化指定游戏的路由。机场订阅配合 Clash 客户端后，可以由规则决定哪些网站、应用走节点。旗舰版里的 IPLC 优化针对游戏延迟，不等于所有软件都会自动加速。选套餐时按流量、设备数和是否需要流媒体解锁来判断，而不是只看「加速器」三个字。</p>\n</details>\n</section>\n<section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n<footer>\n<p>clash官网用于说明机场订阅、客户端下载入口和配置顺序。套餐功能以本页列表为准；节点名称、剩余流量和工单入口以购买后的用户面板为准。请只从可信来源安装客户端，并妥善保管订阅链接。</p>\n</footer>\n</div>\n\n",
+          "hash": "bc8dc4c7ad825f78a5fb642d1a01ba26cf29c7da84afb3a7544caf27fa94ab7a",
+          "seo": {
+            "title": "clash官网：客户端下载、机场订阅与网络加速指南",
+            "keywords": "clash官网,clash官网机场,clash vpn,机场订阅,客户端下载,网络加速,加速器,官网下载",
+            "description": "clash官网介绍机场订阅与 Clash 客户端的关系，说明基础版、旗舰版和团队版套餐，并给出导入订阅、选择节点与系统代理的配置顺序及常见问题。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "donglanrc.cn",
+    "host": "p-33f0e69b81.donglanrc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "a2361c3e6e68e44b9b0cbe706c3ba21e0509bb1622b873490bc2e48939bd7cac",
+    "sitemap.xml": "baf5759452951cea786bbacacd6dcf4160912b63e39d508f471c07fe69914397",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bc36ac15ec0beb3b84869de9ac055d2984c7e4585f009e6a97e1fad8508f25ae",
+    "robots.txt": "086fa1f46511948d61d0734dfafd68cd69fec5f466e25a01e4cf8bfa33fa62e5",
+    "fe5778b608985b2b0b9e6872a54a7ecf.txt": "878ea93f00fcd41e9aa508363196aa0f6546dcedf737e5253c977d9c5778d35b"
+  },
+  "revision": "8e7f4b7eac1d2a760689828a6554e7111850da6b8a7184d76e9d13bde2c84a24"
+}
